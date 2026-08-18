@@ -10,7 +10,7 @@ import {
 const VIDEOS = [
   {
     id: 1,
-    src: '/images/kalinga_zaika.mp4',
+    src: 'https://res.cloudinary.com/dsef1aaww/video/upload/v1782905191/Kalinga_Zaika_xmchav.mp4',
     title: 'Kalinga Zaika',
     subtitle: 'Our signature culinary journey',
     tag: 'Brand Story',
@@ -18,7 +18,7 @@ const VIDEOS = [
   },
   {
     id: 2,
-    src: '/images/promo-video.mp4',
+    src: 'https://res.cloudinary.com/dsef1aaww/video/upload/v1782906602/palatfrom_promo_qjmadi.mp4',
     title: 'Platform Promo',
     subtitle: 'Discover our full-service platform',
     tag: 'Promo',
@@ -26,7 +26,7 @@ const VIDEOS = [
   },
   {
     id: 3,
-    src: '/images/utopia_playstation_venom_post.mp4',
+    src: 'https://res.cloudinary.com/dsef1aaww/video/upload/v1782906134/utopia_playstation_venom_q5utxx.3gp',
     title: 'Utopia × Playstation',
     subtitle: 'Venom edition — collaborative campaign',
     tag: 'Campaign',
@@ -434,10 +434,10 @@ export default function VideoSection() {
 
       <section className="rounded-[2rem] border border-white/10 bg-slate-900/70 shadow-2xl shadow-slate-950/30 backdrop-blur overflow-hidden">
         {/* Header */}
-        <div className="p-6 pb-4 flex flex-wrap items-start justify-between gap-4">
+        <div className="p-4 pb-2 flex flex-wrap items-start justify-between gap-3">
           <div>
             <p className="text-sm font-medium uppercase tracking-[0.3em] text-fuchsia-400">Featured Videos</p>
-            <h2 className="mt-2 text-3xl font-semibold text-white">See our services in action</h2>
+            <h2 className="mt-1 text-2xl font-semibold text-white">See our services in action</h2>
             <p className="mt-2 text-slate-400 text-sm max-w-xl">
               Three stories, one vision — click any preview below to watch with sound.
             </p>
@@ -460,12 +460,12 @@ export default function VideoSection() {
         </div>
 
         {/* Scrolling ticker — right to left */}
-        <div className="mt-2 mb-6">
+        <div className="mt-1 mb-4">
           <ScrollingBand onOpen={openVideo} />
         </div>
 
         {/* Video cards grid (static clickable) */}
-        <div className="px-6 mb-6 grid gap-4 sm:grid-cols-3">
+        <div className="px-4 mb-4 grid gap-3 sm:grid-cols-3">
           {VIDEOS.map((v, i) => (
             <motion.div
               key={v.id}
@@ -503,16 +503,16 @@ export default function VideoSection() {
         </div>
 
         {/* Stats strip */}
-        <div className="px-6 pb-6 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-white/5 pt-5">
+        <div className="px-4 pb-4 grid grid-cols-2 sm:grid-cols-4 gap-3 border-t border-white/5 pt-3">
           {[
             { value: '2M+', label: 'Views', color: 'text-fuchsia-400' },
             { value: '98%', label: 'Satisfaction', color: 'text-cyan-400' },
             { value: '4.9★', label: 'Rating', color: 'text-amber-400' },
             { value: '500+', label: 'Brands featured', color: 'text-emerald-400' },
           ].map((s) => (
-            <div key={s.label} className="text-center rounded-2xl border border-white/10 bg-slate-950/50 p-4">
-              <p className={`text-2xl font-bold ${s.color}`}>{s.value}</p>
-              <p className="mt-1 text-xs text-slate-400">{s.label}</p>
+            <div key={s.label} className="text-center rounded-2xl border border-white/10 bg-slate-950/50 p-3">
+              <p className={`text-xl font-bold ${s.color}`}>{s.value}</p>
+              <p className="mt-0.5 text-xs text-slate-400">{s.label}</p>
             </div>
           ))}
         </div>
