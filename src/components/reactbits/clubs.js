@@ -1,0 +1,48 @@
+const titles = ['The Meridian Club', 'Harbor Society', 'Citylight Circle', 'The Crest Collective', 'Velora Lounge', 'Northstar Club', 'Cobalt Members', 'The Grand Circle', 'Lumen Club', 'Pine & Pearl', 'The Civic House', 'Studio House', 'Oak & Ember', 'The Rooftop Club', 'Avenue Society', 'The Marquee Club', 'The Vesper Circle', 'Sage House', 'The Bell Tower', 'Cedar Social', 'The Olympia Club', 'The Silver Room', 'The Harbor Room', 'The Latitude Club', 'Mosaic Society', 'The Gilded Circle', 'The Atlas Club', 'The Summit House', 'Echelon Club', 'The Linden Circle'];
+const locations = ['Downtown', 'West End', 'Arts Quarter', 'Royal Row', 'Marina Bay', 'Oak Street', 'Hillcrest', 'Old Town', 'Civic Plaza', 'Lakeside'];
+
+const images = [
+  '/images/clubs/club-event-01.jpeg',
+  '/images/clubs/club-event-02.jpeg',
+  '/images/clubs/club-event-03.jpeg',
+  '/images/clubs/club-event-04.jpeg',
+  '/images/clubs/club-event-05.jpeg',
+  '/images/clubs/club-event-06.jpeg',
+  '/images/clubs/club-event-07.jpeg',
+  '/images/clubs/club-event-08.jpeg',
+  '/images/clubs/club-event-09.jpeg',
+  '/images/clubs/club-event-10.jpeg',
+  '/images/clubs/club-event-11.jpeg',
+  '/images/clubs/club-event-12.jpeg',
+  '/images/clubs/club-event-13.jpeg',
+  '/images/clubs/club-event-14.jpeg',
+  '/images/clubs/club-event-15.jpeg',
+  '/images/clubs/club-event-16.jpeg',
+  '/images/clubs/club-event-17.jpeg',
+  '/images/clubs/club-event-18.jpeg',
+  '/images/clubs/club-event-19.jpeg',
+  '/images/clubs/club-event-20.jpeg',
+  '/images/clubs/club-event-21.jpeg',
+  '/images/clubs/club-event-22.jpeg',
+  '/images/clubs/club-event-23.jpeg',
+  '/images/clubs/club-event-24.jpeg',
+  '/images/clubs/club-event-25.jpeg',
+  '/images/clubs/club-event-26.jpeg',
+  '/images/clubs/club-event-27.jpeg',
+  '/images/clubs/club-event-28.jpeg',
+  '/images/clubs/club-event-29.jpeg',
+  '/images/clubs/club-event-30.jpeg',
+];
+
+export const clubs = Array.from({ length: 30 }, (_, index) => ({
+  id: `club-${String(index + 1).padStart(2, '0')}`,
+  title: titles[index % titles.length],
+  location: locations[index % locations.length],
+  rating: Number((4.6 + (index % 4) * 0.1).toFixed(1)),
+  image: images[index],
+  description: `A contemporary private club blending networking, events, wellness, and refined hospitality for modern professionals and social circles.`,
+  category: 'Clubs',
+  contact: `+1 (555) 040-${String((index % 90) + 100).padStart(3, '0')}`,
+  website: `https://www.${titles[index % titles.length].toLowerCase().replace(/[^a-z0-9]+/g, '')}.com`,
+  featured: index < 6,
+}));
